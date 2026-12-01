@@ -1,6 +1,6 @@
 <table align="center"><td>
 <p align="center">
-<img src="https://64.media.tumblr.com/5159c2a04994a24bcdaa6dacb4352297/0e76670ee3f35ccf-fe/s500x750/134e76ba3a08c6b5cbf0e0d385a290be8385ac29.png" width=300 height=20>
+<img src="https://64.media.tumblr.com/31442db607999cecbb8fddb763655c8f/c77a857982cff2b5-3a/s400x600/935e6851cdef32228617e22f9204b33a84473ba2.png" width=320 height=30>
 <table align="left">
 <img style="float: margin-left" align="left" src="https://files.catbox.moe/g7lr2b.webp" height="140" width="140"/>⠀  ⠀⠀⠀⠀⠀
 <td> <p align="center">
