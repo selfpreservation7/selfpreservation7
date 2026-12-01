@@ -1,17 +1,17 @@
 <table align="center"><td>
 <p align="center">
-<img src="https://64.media.tumblr.com/31442db607999cecbb8fddb763655c8f/c77a857982cff2b5-3a/s400x600/935e6851cdef32228617e22f9204b33a84473ba2.png" width=320 height=30>
+<img src="https://64.media.tumblr.com/eeae94b0f8a99d94439637f7d273ff3d/db0513b61d76b40f-2e/s1280x1920/bd74695bfad5812cc6f92c2a0c06bdc35b417e15.pnj" width=350 height=30>
 <table align="left">
 <img style="float: margin-left" align="left" src="https://files.catbox.moe/g7lr2b.webp" height="140" width="140"/>⠀  ⠀⠀⠀⠀⠀
 <td> <p align="center">
-jay he/any
+null lol
 
 
   
-masc term
+evil sx8
 
   
-7w8 sp/so</td></table>
+or peri</td></table>
 
 <details> ⠀⠀⠀⠀⠀⠀⠀⠀⠀<summary> ⠀⠀oomf</summary>
 
@@ -27,4 +27,4 @@ $\color{#c20e0e}\textsf{green name: }$ <a href="https://gitHub.com/parrotsx2">ma
 </table>
 <p align="center">
 
-<p align="center"><a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://roguejay.straw.page/">strawpage</a> ⠀ ⠀⠀
+<p align="center"><a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://roguejay.straw.page/">rentry</a> ⠀ ⠀⠀
