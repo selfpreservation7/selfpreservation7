@@ -12,7 +12,7 @@ party or null
 any prn
 
   
-sx846 /td></table>
+sx846 </td></table>
 
 <details> ⠀⠀⠀⠀⠀⠀⠀⠀⠀<summary> ⠀⠀oomf</summary>
 <p>$\color{#960e0e}\textsf{rob10xians: }$ <a href="https://github.com/prizeflush">elli</a> <a href="https://github.com/casino-flush">arle</a> <a href="https://github.com/deviousduoz">jay</a> <a href="https://github.com/pwppy">kiki</a> <a href="https://github.com/corruptedscall">seer</a> <a href="https://github.com/clockworkclover">kaito</a> <a href="https://github.com/TheTrueEyecollective">scythe</a> <a href="https://github.com/healrr">sword</a> <a href="https://github.com/Gr1mzR0se">scarlet</a>
@@ -21,8 +21,6 @@ $\color{#c20e0e}\textsf{green name: }$ <a href="https://gitHub.com/parrotsx2">ma
 
 </details>
 
-<p> <img src="https://komarev.com/ghpvc/?username=202xyuri&color=db3232"> ⠀⠀⠀⠀<a href="https://github.com/pt-walk-of-fame">ty pt-walk-of-fame</a>  </p>
+<p> <img src="https://komarev.com/ghpvc/?username=202xyuri&color=db3232"> ⠀⠀⠀
 </table>
-<p align="center">
-
 <p align="center"><a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://roguejay.straw.page/">rentry</a> ⠀ ⠀⠀
