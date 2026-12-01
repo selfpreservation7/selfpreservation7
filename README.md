@@ -23,4 +23,4 @@ $\color{#c20e0e}\textsf{green name: }$ <a href="https://gitHub.com/parrotsx2">ma
 
 <p> <img src="https://komarev.com/ghpvc/?username=202xyuri&color=db3232"> ⠀⠀⠀
 </table>
-<p align="center"><a href="https://jaywalkers.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://rentry.co/readbyi">rentry byi</a> ⠀ ⠀⠀
+<p align="center"><a href="https://pwned.atabook.org/">atabook</a>  ⠀⠀⠀⠀⠀<a href="https://rentry.co/readbyi">rentry byi</a> ⠀ ⠀⠀
