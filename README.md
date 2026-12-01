@@ -2,7 +2,7 @@
 <p align="center">
 <img src="https://64.media.tumblr.com/5159c2a04994a24bcdaa6dacb4352297/0e76670ee3f35ccf-fe/s500x750/134e76ba3a08c6b5cbf0e0d385a290be8385ac29.png" width=300 height=20>
 <table align="left">
-<img style="float: margin-left" align="left" src="https://files.catbox.moe/4ndvxw.png" height="120" width="100"/>⠀  ⠀⠀⠀⠀⠀
+<img style="float: margin-left" align="left" src="https://files.catbox.moe/g7lr2b.webp" height="140" width="140"/>⠀  ⠀⠀⠀⠀⠀
 <td> <p align="center">
 jay he/any
 
@@ -23,7 +23,7 @@ $\color{#c20e0e}\textsf{green name: }$ <a href="https://gitHub.com/parrotsx2">ma
 
 </details>
 
-<p> <img src="https://komarev.com/ghpvc/?username=bountyhunterzz&color=7d0909"> ⠀⠀⠀⠀<a href="https://github.com/pt-walk-of-fame">ty pt-walk-of-fame</a>  </p>
+<p> <img src="https://komarev.com/ghpvc/?username=202xyuri&color=7d0909"> ⠀⠀⠀⠀<a href="https://github.com/pt-walk-of-fame">ty pt-walk-of-fame</a>  </p>
 </table>
 <p align="center">
 
